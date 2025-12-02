@@ -2,48 +2,34 @@
 
 CRT Learning Repository
 
-A dedicated learning repository created as part of my Campus Recruitment Training (CRT) journey. This project captures my foundational practice in HTML, CSS, and JavaScript, guided by Vivek Bhawsar Sir, whose mentorship shaped the structure, discipline, and clarity behind this work.
+This repository contains my foundational practice in HTML, CSS, and JavaScript as part of the Campus Recruitment Training (CRT) program, developed under the guidance of Vivek Bhauser Sir.
 
 Purpose
 
-This repository exists to document my learning progress and strengthen my understanding of core web development concepts. Every component, style, and script in this project reflects hands-on exploration, experimentation, and iterative improvement.
+To document core frontend concepts, strengthen technical fundamentals, and maintain a structured record of my learning progress.
 
-What This Repository Represents
+Focus Areas
 
-A student’s journey into frontend development
+HTML: Semantic structure and clean markup
 
-A collection of experiments, practice tasks, and concept implementations
+CSS: Responsive design, layouts, and visual styling
 
-A structured approach to understanding how the web works
-
-CRT-aligned learning focused on clarity, industry standards, and problem-solving
+JavaScript: DOM manipulation, events, and ES6+ basics
 
 
-Learning Focus
+Learning Outcomes
 
-HTML
+Improved understanding of web development fundamentals
 
-Writing clean, semantic, and accessible markup
+Ability to build responsive and interactive interfaces
 
-Understanding document flow and structural hierarchy
-
-Practicing better naming conventions and layout planning
+Adoption of clean, maintainable coding practices
 
 
-CSS
+Usage
 
-Crafting responsive, visually appealing UI
+Open the main HTML file in any browser to review implemented concepts.
 
-Using Flexbox, Grid, selectors, transitions, and custom properties
+Acknowledgment
 
-Exploring modular styling and improving design intuition
-
-
-JavaScript
-
-Strengthening core JS concepts through real examples
-
-DOM manipulation, events, functions, and data handling
-
-Building interactive behaviors using ES6+ patterns
-
+Special thanks to Vivek Bhauser Sir for providing guidance and clarity throughout the CRT sessions.
