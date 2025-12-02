@@ -20,4 +20,4 @@ To document core frontend concepts, strengthen technical fundamentals, and maint
 Open the main HTML file in any modern browser to review the implemented concepts.
 
 ## Acknowledgment  
-Special thanks to **Vivek Bhauser Sir** for his guidance and support throughout the CRT sessions.
+Special thanks to **Vivek Bhawsar Sir** for his guidance and support throughout the CRT sessions.
