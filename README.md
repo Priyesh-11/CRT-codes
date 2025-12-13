@@ -2,30 +2,30 @@
 
 <div align="center">
 
-### 🚀 Live Demo
+### > Live Demo
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Click_Here-brightgreen?style=for-the-badge)](https://whypriyesh.github.io/CRT-codes/index.html)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Click_Here-brightgreen?style=for-the-badge)](https://whypriyesh.github.io/CRT-codes/index.html)
 
-**[👉 View Live Website](https://whypriyesh.github.io/CRT-codes/index.html)**
+**[>> View Live Website](https://whypriyesh.github.io/CRT-codes/index.html)**
 
 </div>
 
 ---
 
-## 📖 About This Project
+## About This Project
 
 This repository documents my web development journey as part of the **Campus Recruitment Training (CRT)** program. It showcases hands-on practice with core frontend technologies, developed under the expert guidance of **Vivek Bhawsar Sir**.
 
 The project demonstrates a progressive learning path from basic HTML structure to interactive JavaScript applications, reflecting real-world development practices.
 
-## 🎯 Purpose
+## Purpose
 
 - **Document** my learning progress in frontend development  
 - **Strengthen** technical fundamentals required for campus placements  
 - **Build** a portfolio of practical web development skills  
 - **Apply** best practices in clean, maintainable code
 
-## 🛠️ Technologies Covered
+## Technologies Covered
 
 | Technology | Focus Areas |
 |------------|-------------|
@@ -33,7 +33,7 @@ The project demonstrates a progressive learning path from basic HTML structure t
 | **CSS3** | Responsive design, Flexbox, Grid, animations, modern layouts |
 | **JavaScript** | DOM manipulation, event handling, ES6+ features, form validation |
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 CRT-codes/
@@ -48,24 +48,24 @@ CRT-codes/
     └── forgot-password.html  # Password recovery
 ```
 
-## ✨ Key Features
+## Key Features
 
-- 🎨 **Modern UI Design** – Clean and visually appealing interface
-- 📱 **Responsive Layout** – Works seamlessly on all devices
-- 🔐 **Authentication System** – Login, Register, and Forgot Password flows
-- ⚡ **Interactive Elements** – Dynamic form validation and user feedback
+- **Modern UI Design** – Clean and visually appealing interface
+- **Responsive Layout** – Works seamlessly on all devices
+- **Authentication System** – Login, Register, and Forgot Password flows
+- **Interactive Elements** – Dynamic form validation and user feedback
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I have gained:
 
-- ✅ Strong understanding of web development fundamentals
-- ✅ Ability to create responsive and interactive user interfaces
-- ✅ Experience with form handling and client-side validation
-- ✅ Knowledge of modern CSS techniques and JavaScript best practices
-- ✅ Skills in organizing code with a clean folder structure
+- [x] Strong understanding of web development fundamentals
+- [x] Ability to create responsive and interactive user interfaces
+- [x] Experience with form handling and client-side validation
+- [x] Knowledge of modern CSS techniques and JavaScript best practices
+- [x] Skills in organizing code with a clean folder structure
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Clone the repository:
    ```bash
@@ -74,6 +74,6 @@ Through this project, I have gained:
 2. Open `index.html` in any modern browser
 3. Explore the different pages and features
 
-## 🙏 Acknowledgment
+## Acknowledgment
 
 Special thanks to **Vivek Bhawsar Sir** for his invaluable guidance and support throughout the CRT sessions. His mentorship has been instrumental in building a strong foundation in web development.
